@@ -54,11 +54,11 @@ reports.
 <!-- RECENT-ACTIVITY:START -->
 
 ```text
+[MERGED] github/advisory-database #9474  [GHSA-2q42-4q24-7rgv] OpenAPI3 version value escapes `e...
 [MERGED] kaathewisegit/aspartik #62  Use u64 for triplet distances
 [MERGED] kaathewisegit/aspartik #61  Parallelize triplet distance matrix
 [MERGED] kaathewisegit/aspartik #60  Add R tree distance matrix benchmark
 [MERGED] Kxrma47/qnode-repo-auditor #32  Add private Review Map session controls
-[OPEN  ] github/advisory-database #9469  [GHSA-992q-9gwp-7r79] ZITADEL: Auto-linking by email: I...
 ```
 
 <!-- RECENT-ACTIVITY:END -->
