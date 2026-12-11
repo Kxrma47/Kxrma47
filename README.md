@@ -49,7 +49,7 @@ Privacy-aware UEBA prototype using host telemetry, event-derived features,
 autoencoder scoring, calibrated rules, chronological evaluation, and structured
 reports.
 
-## `$ tail -n 5 ~/activity.log`
+## `$ tail -n 5 ~/public-prs.log`
 
 <!-- RECENT-ACTIVITY:START -->
 
@@ -106,11 +106,11 @@ VISUALS="React SolidJS D3.js"
 
 ## `$ ./github-signal --public-summary`
 
-Public GitHub activity. Commit counts follow GitHub’s contribution rules.
+Refreshed daily. Commit contributions follow GitHub’s profile rules, and the language breakdown groups them by each repository’s primary language.
 
 <div align="center">
-  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kxrma47&amp;theme=github_dark" alt="Kxrma47 public GitHub statistics" />
-  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kxrma47&amp;theme=github_dark" alt="Kxrma47 top public languages by commit count" />
+  <img width="380" src="./assets/public-stats.svg" alt="Public GitHub statistics for Kxrma47" />
+  <img width="380" src="./assets/public-languages.svg" alt="Public commit contributions grouped by repository language" />
 </div>
 
 ## `$ ./contribution-snake --watch`

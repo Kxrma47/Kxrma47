@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="252" viewBox="0 0 380 252" role="img" aria-labelledby="title">
+  <title id="title">Commits by repo language</title>
+  <rect x="1" y="1" width="378" height="250" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#e6edf3">
+    <text x="20" y="34" font-size="18" font-weight="bold" fill="#56d364">Commits by repo language</text>
+    <text x="20" y="62" font-size="13">Python</text>
+    <text x="360" y="62" font-size="13" text-anchor="end">189</text>
+    <rect x="20" y="68" width="340" height="4" rx="2" fill="#30363d"/>
+    <rect x="20" y="68" width="179.0" height="4" rx="2" fill="#56d364"/>
+    <text x="20" y="91" font-size="13">Rust</text>
+    <text x="360" y="91" font-size="13" text-anchor="end">48</text>
+    <rect x="20" y="97" width="340" height="4" rx="2" fill="#30363d"/>
+    <rect x="20" y="97" width="45.5" height="4" rx="2" fill="#56d364"/>
+    <text x="20" y="120" font-size="13">Jupyter Notebook</text>
+    <text x="360" y="120" font-size="13" text-anchor="end">43</text>
+    <rect x="20" y="126" width="340" height="4" rx="2" fill="#30363d"/>
+    <rect x="20" y="126" width="40.7" height="4" rx="2" fill="#56d364"/>
+    <text x="20" y="149" font-size="13">Java</text>
+    <text x="360" y="149" font-size="13" text-anchor="end">17</text>
+    <rect x="20" y="155" width="340" height="4" rx="2" fill="#30363d"/>
+    <rect x="20" y="155" width="16.1" height="4" rx="2" fill="#56d364"/>
+    <text x="20" y="178" font-size="13">Kotlin</text>
+    <text x="360" y="178" font-size="13" text-anchor="end">13</text>
+    <rect x="20" y="184" width="340" height="4" rx="2" fill="#30363d"/>
+    <rect x="20" y="184" width="12.3" height="4" rx="2" fill="#56d364"/>
+    <text x="20" y="207" font-size="13">Other languages</text>
+    <text x="360" y="207" font-size="13" text-anchor="end">49</text>
+    <rect x="20" y="213" width="340" height="4" rx="2" fill="#30363d"/>
+    <rect x="20" y="213" width="46.4" height="4" rx="2" fill="#56d364"/>
+  </g>
+</svg>
