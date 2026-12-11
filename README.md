@@ -104,11 +104,13 @@ SYSTEMS="PostgreSQL Flask Docker RabbitMQ GitHub-Actions"
 VISUALS="React SolidJS D3.js"
 ```
 
-## `$ ./github-signal --summary`
+## `$ ./github-signal --public-summary`
+
+Public GitHub activity. Commit counts follow GitHub’s contribution rules.
 
 <div align="center">
-  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kxrma47&amp;theme=github_dark" alt="Kxrma47 GitHub statistics: commits, pull requests, issues, and contributed repositories" />
-  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kxrma47&amp;theme=github_dark" alt="Pie-style chart of Kxrma47's top languages by commit count" />
+  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Kxrma47&amp;theme=github_dark" alt="Kxrma47 public GitHub statistics" />
+  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Kxrma47&amp;theme=github_dark" alt="Kxrma47 top public languages by commit count" />
 </div>
 
 ## `$ ./contribution-snake --watch`
