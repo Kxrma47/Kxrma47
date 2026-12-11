@@ -4,17 +4,17 @@
   <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#e6edf3">
     <text x="20" y="34" font-size="18" font-weight="bold" fill="#56d364">Commits by repo language</text>
     <text x="20" y="62" font-size="13">Python</text>
-    <text x="360" y="62" font-size="13" text-anchor="end">191</text>
+    <text x="360" y="62" font-size="13" text-anchor="end">192</text>
     <rect x="20" y="68" width="340" height="4" rx="2" fill="#30363d"/>
-    <rect x="20" y="68" width="179.9" height="4" rx="2" fill="#56d364"/>
+    <rect x="20" y="68" width="180.3" height="4" rx="2" fill="#56d364"/>
     <text x="20" y="91" font-size="13">Rust</text>
     <text x="360" y="91" font-size="13" text-anchor="end">48</text>
     <rect x="20" y="97" width="340" height="4" rx="2" fill="#30363d"/>
-    <rect x="20" y="97" width="45.2" height="4" rx="2" fill="#56d364"/>
+    <rect x="20" y="97" width="45.1" height="4" rx="2" fill="#56d364"/>
     <text x="20" y="120" font-size="13">Jupyter Notebook</text>
     <text x="360" y="120" font-size="13" text-anchor="end">43</text>
     <rect x="20" y="126" width="340" height="4" rx="2" fill="#30363d"/>
-    <rect x="20" y="126" width="40.5" height="4" rx="2" fill="#56d364"/>
+    <rect x="20" y="126" width="40.4" height="4" rx="2" fill="#56d364"/>
     <text x="20" y="149" font-size="13">Java</text>
     <text x="360" y="149" font-size="13" text-anchor="end">17</text>
     <rect x="20" y="155" width="340" height="4" rx="2" fill="#30363d"/>
@@ -26,6 +26,6 @@
     <text x="20" y="207" font-size="13">Other languages</text>
     <text x="360" y="207" font-size="13" text-anchor="end">49</text>
     <rect x="20" y="213" width="340" height="4" rx="2" fill="#30363d"/>
-    <rect x="20" y="213" width="46.1" height="4" rx="2" fill="#56d364"/>
+    <rect x="20" y="213" width="46.0" height="4" rx="2" fill="#56d364"/>
   </g>
 </svg>
