@@ -104,12 +104,12 @@ SYSTEMS="PostgreSQL Flask Docker RabbitMQ GitHub-Actions"
 VISUALS="React SolidJS D3.js"
 ```
 
-## `$ ./github-signal --public-summary`
+## `$ ./github-signal --summary`
 
-Refreshed daily. Commit contributions follow GitHub’s profile rules, and the language breakdown groups them by each repository’s primary language.
+Refreshed daily. The profile total includes anonymized private activity that GitHub shares on the contribution calendar. The commit, PR, issue, and language breakdowns show public activity.
 
 <div align="center">
-  <img width="380" src="./assets/public-stats.svg" alt="Public GitHub statistics for Kxrma47" />
+  <img width="380" src="./assets/public-stats.svg" alt="GitHub profile contribution total and public statistics for Kxrma47" />
   <img width="380" src="./assets/public-languages.svg" alt="Public commit contributions grouped by repository language" />
 </div>
 

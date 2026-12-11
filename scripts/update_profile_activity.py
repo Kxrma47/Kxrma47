@@ -69,11 +69,12 @@ def github_user(query: str, **variables: str) -> dict:
     return response["data"]["user"]
 
 
-def public_commit_activity() -> tuple[Counter[str], int]:
+def profile_activity() -> tuple[int, Counter[str], int]:
     years = github_user("""query($login: String!) {
       user(login: $login) { contributionsCollection { contributionYears } }
     }""")["contributionsCollection"]["contributionYears"]
     now = datetime.now(timezone.utc)
+    profile_contributions = 0
     languages: Counter[str] = Counter()
     repositories: set[str] = set()
     for year in years:
@@ -83,13 +84,16 @@ def public_commit_activity() -> tuple[Counter[str], int]:
             continue
         user = github_user("""query($login: String!, $start: DateTime!, $end: DateTime!) {
           user(login: $login) { contributionsCollection(from: $start, to: $end) {
+            contributionCalendar { totalContributions }
             commitContributionsByRepository(maxRepositories: 100) {
               repository { id visibility primaryLanguage { name } }
               contributions { totalCount }
             }
           } }
         }""", start=start.isoformat(), end=end.isoformat())
-        by_repo = user["contributionsCollection"]["commitContributionsByRepository"]
+        collection = user["contributionsCollection"]
+        profile_contributions += collection["contributionCalendar"]["totalContributions"]
+        by_repo = collection["commitContributionsByRepository"]
         if len(by_repo) >= 100:
             raise RuntimeError(f"GitHub's repository limit may truncate commit contributions for {year}")
         for item in by_repo:
@@ -99,7 +103,7 @@ def public_commit_activity() -> tuple[Counter[str], int]:
             repositories.add(repo["id"])
             name = (repo["primaryLanguage"] or {}).get("name", "Unclassified")
             languages[name] += item["contributions"]["totalCount"]
-    return languages, len(repositories)
+    return profile_contributions, languages, len(repositories)
 
 
 def card(title: str, content: str) -> str:
@@ -117,10 +121,10 @@ def card(title: str, content: str) -> str:
 def stats_card(rows: list[tuple[str, int]]) -> str:
     lines = []
     for i, (label, count) in enumerate(rows):
-        y = 66 + 30 * i
+        y = 64 + 27 * i
         lines.append(f'    <text x="20" y="{y}" font-size="14">{escape(label)}</text>')
         lines.append(f'    <text x="360" y="{y}" font-size="16" text-anchor="end" fill="#7ee787">{count:,}</text>')
-    return card("Public GitHub activity", "\n".join(lines))
+    return card("GitHub profile activity", "\n".join(lines))
 
 
 def languages_card(languages: Counter[str]) -> str:
@@ -172,14 +176,15 @@ def update_readme(lines: list[str]) -> None:
 
 
 def main() -> None:
-    languages, repositories = public_commit_activity()
+    contributions, languages, repositories = profile_activity()
     rows = [
+        ("Profile contributions, all years", contributions),
         ("Stars, including forks", public_stars()),
-        ("Commit contributions", sum(languages.values())),
-        ("Pull requests opened", public_count("is:pr")),
-        ("Pull requests merged", public_count("is:pr is:merged")),
-        ("Issues opened", public_count("is:issue")),
-        ("Repos with commit contributions", repositories),
+        ("Public commit contributions", sum(languages.values())),
+        ("Public PRs opened", public_count("is:pr")),
+        ("Public PRs merged", public_count("is:pr is:merged")),
+        ("Public issues opened", public_count("is:issue")),
+        ("Public repos with my commits", repositories),
     ]
     update_readme(recent_pull_requests())
     (ASSETS / "public-stats.svg").write_text(stats_card(rows), encoding="utf-8")
